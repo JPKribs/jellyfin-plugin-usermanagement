@@ -1,3 +1,13 @@
+<img src="https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/necto/logo.svg" alt="Necto" width="96" align="left">
+
+**User Management is retired in favor of [Necto](https://github.com/siphonophore-org/necto).** Groups, invites and password rules are part of Necto.
+
+This plugin gets no updates after **January 1, 2027**, when this repository is archived. Install Necto from `https://repo.siphonophore.org/stable` and see the [Necto documentation](https://necto.siphonophore.org) to get started.
+
+<br clear="left">
+
+---
+
 <img src="docs/assets/icon.png" alt="User Management" width="96" align="left">
 
 A Jellyfin plugin for managing Jellyfin users via groups. It manages **Permissions**, **Password Validation**, **User Expiry**, **User Inactivity**, **Session Cleanup**, and **Invite Links**, applying each to every member of a group.
